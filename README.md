@@ -1,0 +1,1 @@
+KTE Avito image assets.
